@@ -1,0 +1,182 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1739371042
+icon.svg::CompressedTexture2D::9060121821574325349::1731859221::1731859232::1::::<><>::
+::res://addons/::1735639681
+::res://addons/ez_dialogue/::1736447428
+dialogue_reader.gd::GDScript::-1::1736447428::0::1::::EzDialogueReader<>Node<>::
+ez_dialogue.gd::GDScript::-1::1723761765::0::1::::<>EditorPlugin<>::
+ez_dialogue_node.gd::GDScript::-1::1736447428::0::1::::EzDialogue<>EzDialogueReader<>::
+icon.png::CompressedTexture2D::2414271939245481685::1723761765::1735639718::1::::<><>::
+plugin.cfg::TextFile::-1::1723761765::0::1::::<><>::
+::res://addons/ez_dialogue/dialogue_resource/::1736447428
+dialogue_command.gd::GDScript::-1::1723761765::0::1::::DialogueCommand<>Resource<>::
+dialogue_node.gd::GDScript::-1::1723761765::0::1::::DialogueNode<>Resource<>::
+dialogue_parser.gd::GDScript::-1::1723761765::0::1::::DialogueParser<>RefCounted<>::
+dialogue_resource.gd::GDScript::-1::1723761765::0::1::::DialogueResource<>Resource<>::
+dialogue_response.gd::GDScript::-1::1736447428::0::1::::DialogueResponse<>Resource<>::
+::res://addons/ez_dialogue/dialogue_test/::1723761765
+dialogue_test.gd::GDScript::-1::1723761765::0::1::::DialogueTest<>Node<>::
+::res://addons/ez_dialogue/main_screen/::1735639718
+dialogue_graph_node.tscn::PackedScene::7794172821545211886::1723761765::0::1::::<><>::
+draw_container.gd::GDScript::-1::1723761765::0::1::::<>GraphEdit<>::
+ezd_syntax.gd::GDScript::-1::1723761765::0::1::::<>SyntaxHighlighter<>::
+main.tscn::PackedScene::6824435439852214696::1723761765::0::1::::<><>::res://addons/ez_dialogue/main_screen/main_panel.gd<>res://addons/ez_dialogue/main_screen/draw_container.gd<>uid://buwm2t0sdxgw::::res://addons/ez_dialogue/main_screen/ProggyVector Regular.ttf<>res://addons/ez_dialogue/main_screen/name_editor.gd<>res://addons/ez_dialogue/main_screen/ezd_syntax.gd<>res://addons/ez_dialogue/main_screen/search_bar.gd
+main_panel.gd::GDScript::-1::1723761765::0::1::::MainDiagPanel<>Panel<>::
+name_editor.gd::GDScript::-1::1723761765::0::1::::<>LineEdit<>::
+ProggyVector Regular.ttf::FontFile::4096165767952021228::1723761765::1735639718::1::::<><>::
+search_bar.gd::GDScript::-1::1723761765::0::1::::<>Panel<>::
+::res://Combat System/::1732556238
+AI.cs::CSharpScript::-1::1738789572::0::1::::<>Node<>::
+CombatManager.cs::CSharpScript::-1::1738879107::0::1::::<>Node<>::
+::res://Dialogue System/::1736677605
+ChoiceButton.gd::GDScript::-1::1736447428::0::1::::choice_button<>Button<>::
+choice_button.tscn::PackedScene::4941573872400153043::1735668509::0::1::::<><>::res://Dialogue System/ChoiceButton.gd
+::res://Dialogue System/Dialogue Trees/::1736932199
+test_dialogue.json::JSON::-1::1736932199::0::1::::<><>::
+::res://Exploration System/::1735198228
+Event.cs::CSharpScript::-1::1735890918::0::1::::Event<>Resource<>::
+EventTable.cs::CSharpScript::-1::1735567349::0::1::::EventTable<>Resource<>::
+ExplorationManager.cs::CSharpScript::-1::1738709226::0::1::::<>Control<>::
+::res://Exploration System/Events/::1735827189
+DialogueEvent.cs::CSharpScript::-1::1735889994::0::1::::DialogueEvent<>Event<>::
+Encounter.cs::CSharpScript::-1::1735286209::0::1::::Encounter<>Event<>::
+ExitEvent.tres::Resource/Event::3186630864411202667::1735567424::0::1::::<><>::uid://cjdhpad4wb7rs::::res://UI/Exploration/Icons/Locations/exit_door.png<>res://Exploration System/Event.cs
+::res://Exploration System/Events/Dialogue Events/::1736266813
+TestDialogueEvent.tres::Resource/DialogueEvent::8628608269618367600::1736266813::0::1::::<><>::res://Dialogue System/Dialogue Trees/test_dialogue.json<>res://Exploration System/Events/DialogueEvent.cs<>uid://cgq4cyt4ps2xm::::res://UI/Combat/Icons/placeholder-shield-removebg-preview.png
+::res://Exploration System/Events/Encounters/::1738702819
+TestEncounter2.tres::Resource/Encounter::924505777653190124::1735199421::0::1::::<><>::uid://dfqmdnnjiesg8::::res://Sheets/Enemies/TestEnemy.tres<>res://Exploration System/Events/Encounter.cs
+TestEncounter.tres::Resource/Encounter::1027998978525835292::1738702819::0::1::::<><>::res://Exploration System/Events/Encounter.cs<>uid://dfqmdnnjiesg8::::res://Sheets/Enemies/TestEnemy.tres
+::res://Exploration System/Events/Event Tables/::1738703228
+TestTable.tres::Resource/EventTable::4809393334091983539::1738703228::0::1::::<><>::uid://ov7805h8r66k::::res://Exploration System/Events/Encounters/TestEncounter.tres<>res://Exploration System/EventTable.cs<>uid://blnvlysu5gbgl::::res://Exploration System/Events/ExitEvent.tres<>uid://du606gxgv2jt5::::res://Exploration System/Events/Dialogue Events/TestDialogueEvent.tres
+::res://Game States/::1735902882
+GameState.cs::CSharpScript::-1::1738608539::0::1::::GameState<>Resource<>::
+GameState.tres::Resource/GameState::2032715437781514055::1735902882::0::1::::<><>::res://Game States/GameState.cs
+::res://General/::1735211918
+Game.cs::CSharpScript::-1::1738702430::0::1::::<>Node<>::
+PlayerInfo.cs::CSharpScript::-1::1738610787::0::1::::<>Node<>::
+::res://Item System/::1737285564
+EquippableItem.cs::CSharpScript::-1::1737286463::0::1::::EquippableItem<>Item<>::
+Inventory.cs::CSharpScript::-1::1737327575::0::1::::<>Resource<>::
+Item.cs::CSharpScript::-1::1737314768::0::1::::Item<>Resource<>::
+ItemSlot.cs::CSharpScript::-1::1737109656::0::1::::ItemSlot<>Resource<>::
+::res://Item System/Items/::1737832185
+health_potion.tres::Resource/Item::6070365690143200709::1737832185::0::1::::<><>::res://Item System/Item.cs
+heavy_armor.tres::Resource/EquippableItem::1390557579010135527::1737314758::0::1::::<><>::res://Item System/EquippableItem.cs
+::res://POTs/::1735915243
+::res://RPG system/::1737285848
+AttackInfo.cs::CSharpScript::-1::1733749877::0::1::::AttackInfo<>Resource<>::
+Equips.cs::CSharpScript::-1::1737285887::0::1::::<>Resource<>::
+Sheet.cs::CSharpScript::-1::1738879213::0::1::::Sheet<>Resource<>::
+Skill.cs::CSharpScript::-1::1738878091::0::1::::Skill<>Node<>::
+Stat.cs::CSharpScript::-1::1733393482::0::1::::Stat<>Resource<>::
+StatBlock.cs::CSharpScript::-1::1733683094::0::1::::StatBlock<>Resource<>::
+StatModifier.cs::CSharpScript::-1::1731859353::0::1::::StatModifier<>Resource<>::
+StatusEffect.cs::CSharpScript::-1::1738880021::0::1::::<>Node<>::
+::res://RPG system/Skills/::1738878220
+ApplyStatusEffect.cs::CSharpScript::-1::1733781333::0::1::::<>Skill<>::
+Attack.cs::CSharpScript::-1::1738878122::0::1::::<>Skill<>::
+attack.tscn::PackedScene::8203899425368767018::1738878220::0::1::::<><>::res://RPG system/Skills/Attack.cs<>uid://da8lupy1orf44::::res://Visuals/Skill Effects/WhiteFlash.tres
+Blast.cs::CSharpScript::-1::1738878135::0::1::::Blast<>Skill<>::
+blast.tscn::PackedScene::2764250398494416511::1738878220::0::1::::<><>::res://RPG system/Skills/Blast.cs<>res://RPG system/AttackInfo.cs<>uid://da8lupy1orf44::::res://Visuals/Skill Effects/WhiteFlash.tres
+cut.tscn::PackedScene::5570327805777857028::1738263914::0::1::::<><>::res://RPG system/Skills/ApplyStatusEffect.cs<>uid://bdrj6280qh6dj::::res://RPG system/Status Effects/bleed_effect.tscn<>res://Visuals/Skill Effects/SkillEffect.cs
+Defend.cs::CSharpScript::-1::1733253977::0::1::::<>Skill<>::
+defend.tscn::PackedScene::4867019855353677207::1738263968::0::1::::<><>::res://RPG system/Skills/Defend.cs<>uid://dgqbkfcmecaxn::::res://RPG system/Status Effects/defend_effect.tscn<>uid://da8lupy1orf44::::res://Visuals/Skill Effects/WhiteFlash.tres
+Heal.cs::CSharpScript::-1::1733126775::0::1::::<>Skill<>::
+heal.tscn::PackedScene::7952815941948712135::1738263977::0::1::::<><>::res://RPG system/Skills/Heal.cs<>uid://bionkhwab2lcn::::res://Visuals/Skill Effects/GreenFlash.tres
+Rest.cs::CSharpScript::-1::1733386508::0::1::::<>Skill<>::
+rest.tscn::PackedScene::4319676347796491191::1733401381::0::1::::<><>::res://RPG system/Skills/Rest.cs
+::res://RPG system/Status Effects/::1734545477
+bleed_effect.tscn::PackedScene::2632684919238742019::1734545477::0::1::::<><>::res://RPG system/Status Effects/DotEffect.cs<>res://RPG system/AttackInfo.cs
+defend_effect.tscn::PackedScene::7613503998161278699::1734545477::0::1::::<><>::res://RPG system/Status Effects/StatModEffect.cs<>res://RPG system/StatModifier.cs<>uid://cgq4cyt4ps2xm::::res://UI/Combat/Icons/placeholder-shield-removebg-preview.png
+DotEffect.cs::CSharpScript::-1::1738879885::0::1::::<>Node<>::
+StatModEffect.cs::CSharpScript::-1::1733337278::0::1::::<>Node<>::
+::res://Sheets/::1732189744
+::res://Sheets/Enemies/::1738702819
+TestEnemy.tres::Resource/Sheet::7543970977935130805::1738702819::0::1::::<><>::res://RPG system/Sheet.cs<>res://RPG system/Equips.cs<>uid://bfna2hbdvienf::::res://RPG system/Skills/blast.tscn<>res://RPG system/Stat.cs<>res://RPG system/StatBlock.cs<>res://RPG system/AttackInfo.cs
+::res://Sheets/Party/::1738935578
+TestParty2.tres::Resource/Sheet::5873934054515052715::1738935578::0::1::::<><>::res://RPG system/Sheet.cs<>uid://dlknymo61bx8b::::res://RPG system/Skills/heal.tscn<>res://RPG system/Equips.cs<>res://RPG system/Stat.cs<>uid://clmkqq2npkp2s::::res://RPG system/Skills/cut.tscn<>res://RPG system/AttackInfo.cs<>res://RPG system/StatBlock.cs
+TestParty.tres::Resource/Sheet::182374240144704282::1738935578::0::1::::<><>::res://RPG system/Sheet.cs<>res://RPG system/Equips.cs<>uid://bfna2hbdvienf::::res://RPG system/Skills/blast.tscn<>res://RPG system/Stat.cs<>uid://clmkqq2npkp2s::::res://RPG system/Skills/cut.tscn<>res://RPG system/StatBlock.cs<>res://RPG system/AttackInfo.cs
+::res://Translations/::1736932052
+TestTranslation.csv::Translation::5196941664710592826::1736932047::1736932052::1::::<><>::
+TestTranslation.eng.translation::OptimizedTranslation::3646256494829841770::1736932052::0::1::::<><>::
+TestTranslation.it.translation::OptimizedTranslation::7176006853515927506::1736932052::0::1::::<><>::
+::res://UI/::1736592952
+::res://UI/Combat/::1738935579
+ActionDrawer.cs::CSharpScript::-1::1737999593::0::1::::<>Control<>::
+action_drawer.tscn::PackedScene::2559990091953318162::1734545477::0::1::::<><>::res://UI/Combat/ActionDrawer.cs<>uid://bhjj3u6xrbr2h::::res://UI/Combat/skill_button.tscn<>uid://bko14roeu1ouo::::res://UI/Combat/Icons/placeholder-sword.jpg<>res://UI/Combat/SkillButton.cs<>uid://cgq4cyt4ps2xm::::res://UI/Combat/Icons/placeholder-shield-removebg-preview.png<>uid://byblcs4360etj::::res://UI/Combat/skill_description_display.tscn<>uid://cn6hiac7rqrkl::::res://UI/Combat/Icons/rest_icon-removebg-preview.png
+AiSkillDisplay.cs::CSharpScript::-1::1733080843::0::1::::<>Control<>::
+ai_skill_display.tscn::PackedScene::3499093035698133151::1733148665::0::1::::<><>::res://UI/Combat/AiSkillDisplay.cs
+BattleInterface.cs::CSharpScript::-1::1738878989::0::1::::<>Control<>::
+battle_interface.tscn::PackedScene::4256315294965954954::1738935578::0::1::::<><>::res://UI/Combat/BattleInterface.cs<>uid://bwnm4qvqoeaie::::res://UI/Combat/character_icon.tscn<>uid://c4r4503fnpl4l::::res://UI/Combat/turn_display.tscn<>uid://cfbtskc3b7jyw::::res://UI/Combat/Icons/playerturnframe_bg.png<>uid://culxaylya3f7::::res://Sheets/Party/TestParty.tres<>uid://b4gfby8ffbulf::::res://UI/Combat/Icons/aiturnframe_bg.png<>uid://cpxm3ob1oskel::::res://Sheets/Party/TestParty2.tres<>uid://bcqcwsgrewmco::::res://UI/Combat/action_drawer.tscn<>uid://w40wpr50376h::::res://UI/Combat/selected_skill_display.tscn<>uid://bp38s0bodp8ox::::res://UI/Combat/ai_skill_display.tscn
+CharacterIcon.cs::CSharpScript::-1::1738879049::0::1::::<>Control<>::
+character_icon.tscn::PackedScene::3958193420029358164::1738935578::0::1::::<><>::res://UI/Combat/CharacterIcon.cs<>res://RPG system/Sheet.cs<>res://RPG system/Equips.cs<>uid://bsp5io55uurw7::::res://UI/Combat/health_change_display.tscn<>res://UI/Combat/CounterBar.cs<>uid://bm22mw8anktq8::::res://UI/Combat/status_effect_display.tscn<>uid://8p6naegdvlt8::::res://UI/Combat/Icons/action_icon.png
+CounterBar.cs::CSharpScript::-1::1733145446::0::1::::<>ProgressBar<>::
+counter_bar.tscn::PackedScene::676008831812954441::1733386397::0::1::::<><>::res://UI/Combat/CounterBar.cs
+HealthChangeDisplay.cs::CSharpScript::-1::1733249661::0::1::::<>Label<>::
+health_change_display.tscn::PackedScene::3682622114684444144::1733743299::0::1::::<><>::res://UI/Combat/HealthChangeDisplay.cs
+SelectedSkillDisplay.cs::CSharpScript::-1::1733401584::0::1::::<>Control<>::
+selected_skill_display.tscn::PackedScene::1605579542699052181::1732899589::0::1::::<><>::res://UI/Combat/SelectedSkillDisplay.cs
+SkillButton.cs::CSharpScript::-1::1737306278::0::1::::<>Button<>::
+SkillDescriptionDisplay.cs::CSharpScript::-1::1733406101::0::1::::<>Control<>::
+skill_button.tscn::PackedScene::2896919543533833113::1738935578::0::1::::<><>::res://UI/Combat/SkillButton.cs<>uid://byblcs4360etj::::res://UI/Combat/skill_description_display.tscn
+skill_description_display.tscn::PackedScene::4073689758802415767::1733743299::0::1::::<><>::res://UI/Combat/SkillDescriptionDisplay.cs
+StatusEffectDisplay.cs::CSharpScript::-1::1738880027::0::1::::<>Control<>::
+status_effect_display.tscn::PackedScene::3286087001550693741::1738935579::0::1::::<><>::res://UI/Combat/StatusEffectDisplay.cs<>uid://cgq4cyt4ps2xm::::res://UI/Combat/Icons/placeholder-shield-removebg-preview.png
+TurnOrderDisplay.cs::CSharpScript::-1::1735226645::0::1::::<>Control<>::
+turn_display.tscn::PackedScene::6845227977898961785::1734545477::0::1::::<><>::uid://cfbtskc3b7jyw::::res://UI/Combat/Icons/playerturnframe_bg.png
+turn_order_display.tscn::PackedScene::6064599995712448624::1736579570::0::1::::<><>::res://UI/Combat/TurnOrderDisplay.cs<>uid://c4r4503fnpl4l::::res://UI/Combat/turn_display.tscn
+::res://UI/Combat/Icons/::1734456088
+action_icon.png::CompressedTexture2D::2349102954919167339::1733742292::1733742293::1::::<><>::
+aiturnframe.png::CompressedTexture2D::8649233448336218162::1734456087::1734456088::1::::<><>::
+aiturnframe_bg.png::CompressedTexture2D::4434590098251006851::1734456087::1734456088::1::::<><>::
+placeholder-shield-removebg-preview.png::CompressedTexture2D::5228770128907489254::1732727926::1732727926::1::::<><>::
+placeholder-sword.jpg::CompressedTexture2D::3118841753199153278::1732727673::1732727673::1::::<><>::
+playerturnframe.png::CompressedTexture2D::1526868122577324950::1734456087::1734456088::1::::<><>::
+playerturnframe_bg.png::CompressedTexture2D::5127036260081182202::1734456087::1734456088::1::::<><>::
+rest_icon-removebg-preview.png::CompressedTexture2D::5749731354923989555::1733386316::1733386316::1::::<><>::
+::res://UI/Dialogue/::1737994088
+DialogBoxCsharpInterface.cs::CSharpScript::-1::1737977345::0::1::::<>Control<>::
+DialogueAutoscrollInterface.cs::CSharpScript::-1::1737993987::0::1::::<>Control<>::
+DialogueBox.gd::GDScript::-1::1736932125::0::1::::dialogue_box<>Control<>::
+DialogueEventInterface.cs::CSharpScript::-1::1735890931::0::1::::<>Control<>::
+DialogueTextUI.cs::CSharpScript::-1::1737977193::0::1::::<>RichTextLabel<>::
+dialogue_autoscroll.tscn::PackedScene::982469768308592776::1737994088::0::1::::<><>::res://UI/Dialogue/DialogueAutoscrollInterface.cs
+dialogue_box.tscn::PackedScene::3916208401247558583::1737991909::0::1::::<><>::res://UI/Dialogue/DialogueBox.gd<>uid://ccny88wondmlf::::res://Dialogue System/choice_button.tscn<>res://addons/ez_dialogue/ez_dialogue_node.gd<>res://Dialogue System/Dialogue Trees/test_dialogue.json<>res://UI/Dialogue/DialogueTextUI.cs<>res://UI/Dialogue/DialogBoxCsharpInterface.cs
+dialogue_event_interface.tscn::PackedScene::964702826981175373::1737991909::0::1::::<><>::res://UI/Dialogue/DialogueEventInterface.cs<>uid://cgq4cyt4ps2xm::::res://UI/Combat/Icons/placeholder-shield-removebg-preview.png<>uid://bv2bm6rrn6nvr::::res://UI/Dialogue/dialogue_box.tscn
+::res://UI/Exploration/::1737991909
+ExplorationSquare.cs::CSharpScript::-1::1736268807::0::1::::<>Control<>::
+exploration_screen.tscn::PackedScene::7616859354194003805::1737991909::0::1::::<><>::res://Exploration System/ExplorationManager.cs<>uid://dyx4peovibpml::::res://UI/Exploration/exploration_square.tscn<>uid://dker2c0bexovy::::res://UI/Exploration/player_icon_exploration.tscn<>uid://caryagogpi5vb::::res://Exploration System/Events/Event Tables/TestTable.tres<>uid://1clau0glb8xa::::res://UI/Exploration/Icons/Locations/enter_door.png<>uid://n0krq5pi6646::::res://UI/Dialogue/dialogue_event_interface.tscn
+exploration_square.tscn::PackedScene::8893062799119810183::1736676154::0::1::::<><>::res://UI/Exploration/ExplorationSquare.cs<>uid://8p6naegdvlt8::::res://UI/Combat/Icons/action_icon.png
+PlayerIconExploration.cs::CSharpScript::-1::1738703099::0::1::::<>Control<>::
+player_icon_exploration.tscn::PackedScene::7870488547506840562::1735854009::0::1::::<><>::res://UI/Exploration/PlayerIconExploration.cs<>uid://db0m2qfh48rk5::::res://UI/Exploration/Icons/PlayerIndicator.png
+::res://UI/Exploration/Icons/::1735483258
+PlayerIndicator.png::CompressedTexture2D::7281838007373202862::1735122275::1735122276::1::::<><>::
+::res://UI/Exploration/Icons/Locations/::1735562329
+enter_door.png::CompressedTexture2D::1829707666391896394::1735562320::1735562320::1::::<><>::
+exit_door.png::CompressedTexture2D::5411185905230128412::1735562329::1735562329::1::::<><>::
+::res://UI/Hub/::1738935578
+HubButton.cs::CSharpScript::-1::1736676901::0::1::::<>Control<>::
+HubScreen.cs::CSharpScript::-1::1738702867::0::1::::<>Control<>::
+hub_button.tscn::PackedScene::4006876040042245244::1737573903::0::1::::<><>::res://UI/Hub/HubButton.cs
+hub_screen.tscn::PackedScene::8198994087049968263::1738935578::0::1::::<><>::res://UI/Hub/HubScreen.cs<>uid://bxc7wsnjpddai::::res://UI/Hub/hub_button.tscn
+::res://UI/Hub/Party Management/::1737974560
+EquipmentButton.cs::CSharpScript::-1::1737309281::0::1::::<>Button<>::
+PartyCharacterIcon.cs::CSharpScript::-1::1736788269::0::1::::<>Control<>::
+PartyManagementInterface.cs::CSharpScript::-1::1737976096::0::1::::<>Control<>::
+party_character_icon.tscn::PackedScene::8996965200135940633::1737564683::0::1::::<><>::res://UI/Hub/Party Management/PartyCharacterIcon.cs
+party_management_interface.tscn::PackedScene::6911156920550841076::1737974560::0::1::::<><>::res://UI/Hub/Party Management/PartyManagementInterface.cs<>uid://d1ggx47cs5wov::::res://UI/Hub/Party Management/party_character_icon.tscn<>uid://bvj761kpim5kc::::res://UI/Hub/Shop/item_button.tscn<>res://UI/Hub/Party Management/EquipmentButton.cs
+::res://UI/Hub/Preparation/::1738935579
+PartyCharacterButton.cs::CSharpScript::-1::1737569449::0::1::::<>Control<>::
+party_character_button.tscn::PackedScene::2998727635420018864::1737991909::0::1::::<><>::res://UI/Hub/Preparation/PartyCharacterButton.cs
+PreparationInterface.cs::CSharpScript::-1::1738608374::0::1::::<>Control<>::
+preparation_interface.tscn::PackedScene::5498255586250845667::1738935579::0::1::::<><>::uid://d1ggx47cs5wov::::res://UI/Hub/Party Management/party_character_icon.tscn<>res://UI/Hub/Preparation/PreparationInterface.cs<>uid://biyuuutvoqy13::::res://UI/Hub/Preparation/party_character_button.tscn<>uid://bvj761kpim5kc::::res://UI/Hub/Shop/item_button.tscn
+::res://UI/Hub/Shop/::1737991909
+ItemButton.cs::CSharpScript::-1::1737406307::0::1::::<>Control<>::
+item_button.tscn::PackedScene::3880965485005774350::1737991909::0::1::::<><>::res://UI/Hub/Shop/ItemButton.cs
+ShopInterface.cs::CSharpScript::-1::1737832234::0::1::::<>Control<>::
+shop_interface.tscn::PackedScene::9114782766300877137::1737974561::0::1::::<><>::res://UI/Hub/Shop/ShopInterface.cs<>uid://bvj761kpim5kc::::res://UI/Hub/Shop/item_button.tscn
+::res://Visuals/::1733125524
+::res://Visuals/Skill Effects/::1738935578
+GreenFlash.tres::Resource/SkillEffect::2977640301850768485::1738935578::0::1::::<><>::res://Visuals/Skill Effects/SkillEffect.cs
+SkillEffect.cs::CSharpScript::-1::1733126437::0::1::::SkillEffect<>Resource<>::
+WhiteFlash.tres::Resource/SkillEffect::7228090945888067635::1738935578::0::1::::<><>::res://Visuals/Skill Effects/SkillEffect.cs

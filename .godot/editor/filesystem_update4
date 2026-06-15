@@ -1,0 +1,71 @@
+res://UI/Hub/hub_screen.tscn
+res://Visuals/Skill Effects/WhiteFlash.tres
+res://Sheets/Party/TestParty.tres
+res://Visuals/Skill Effects/GreenFlash.tres
+res://Sheets/Party/TestParty2.tres
+res://Sheets/Enemies/TestEnemy.tres
+res://Exploration System/Events/Encounters/TestEncounter2.tres
+res://Exploration System/Events/Encounters/TestEncounter.tres
+res://Exploration System/Events/Event Tables/TestTable.tres
+res://UI/Combat/battle_interface.tscn
+res://UI/Combat/character_icon.tscn
+res://UI/Combat/skill_button.tscn
+res://UI/Hub/Preparation/preparation_interface.tscn
+res://UI/Combat/status_effect_display.tscn
+res://UI/Hub/Party Management/PartyCharacterIcon.cs
+res://Game States/GameState.cs
+res://UI/Combat/BattleInterface.cs
+res://RPG system/AttackInfo.cs
+res://Exploration System/EventTable.cs
+res://UI/Dialogue/DialogBoxCsharpInterface.cs
+res://RPG system/Skills/ApplyStatusEffect.cs
+res://UI/Dialogue/DialogueAutoscrollInterface.cs
+res://RPG system/Skills/Attack.cs
+res://Exploration System/Event.cs
+res://Item System/Inventory.cs
+res://UI/Dialogue/DialogueTextUI.cs
+res://RPG system/Stat.cs
+res://UI/Exploration/PlayerIconExploration.cs
+res://General/Game.cs
+res://Item System/Item.cs
+res://UI/Combat/CharacterIcon.cs
+res://UI/Hub/Party Management/PartyManagementInterface.cs
+res://UI/Combat/SkillButton.cs
+res://Visuals/Skill Effects/SkillEffect.cs
+res://UI/Combat/SelectedSkillDisplay.cs
+res://UI/Combat/CounterBar.cs
+res://Item System/ItemSlot.cs
+res://UI/Hub/Preparation/PartyCharacterButton.cs
+res://UI/Hub/Party Management/EquipmentButton.cs
+res://RPG system/StatusEffect.cs
+res://UI/Combat/HealthChangeDisplay.cs
+res://Item System/EquippableItem.cs
+res://UI/Hub/HubScreen.cs
+res://UI/Combat/ActionDrawer.cs
+res://RPG system/Sheet.cs
+res://RPG system/Skills/Blast.cs
+res://UI/Hub/Shop/ShopInterface.cs
+res://RPG system/Skills/Heal.cs
+res://UI/Combat/SkillDescriptionDisplay.cs
+res://UI/Combat/AiSkillDisplay.cs
+res://UI/Hub/Preparation/PreparationInterface.cs
+res://UI/Hub/Shop/ItemButton.cs
+res://RPG system/Skills/Defend.cs
+res://UI/Combat/StatusEffectDisplay.cs
+res://UI/Dialogue/DialogueEventInterface.cs
+res://Combat System/AI.cs
+res://General/PlayerInfo.cs
+res://RPG system/Status Effects/DotEffect.cs
+res://Exploration System/Events/DialogueEvent.cs
+res://RPG system/Equips.cs
+res://UI/Hub/HubButton.cs
+res://RPG system/Skills/Rest.cs
+res://RPG system/StatModifier.cs
+res://RPG system/Status Effects/StatModEffect.cs
+res://UI/Combat/TurnOrderDisplay.cs
+res://Combat System/CombatManager.cs
+res://Exploration System/ExplorationManager.cs
+res://UI/Exploration/ExplorationSquare.cs
+res://RPG system/Skill.cs
+res://RPG system/StatBlock.cs
+res://Exploration System/Events/Encounter.cs
